@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAMSARA · A gameplay programming case study by Pan Yu Zhong">
+  <meta name="theme-color" content="#0a0a0c">
+  <title>SAMSARA · Pan Yu Zhong</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span>PAN YU ZHONG</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#sculpture">Sculpting</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell case">
+    <a class="text-link back-link" href="index.html#work"><span aria-hidden="true">←</span> All projects</a>
+    <div class="case-header">
+      <div>
+        <p class="eyebrow">THIRD-PERSON ACTION RPG · SHIH HSIN UNIVERSITY CAPSTONE</p>
+        <h1 lang="en">SAMSARA</h1>
+        <p class="case-intro">Players earn souls from defeated enemies and borrow their forms in combat. They can equip two forms at once and use a flexible stat allocation system to build around their preferred playstyle.</p>
+      </div>
+      <div class="case-cover samsara">
+        <img src="assets/samsara-arena.jpg" width="1549" height="1014" alt="The SAMSARA boss arena under a full moon">
+      </div>
+    </div>
+    <dl class="case-meta">
+      <div><dt>My role</dt><dd>I led a five-person team over 18 months, owned all game programming, and contributed to game and level design, character modeling, rigging, environment art, and VFX.</dd></div>
+      <div><dt>Tools &amp; technology</dt><dd>Unreal Engine 5.6, Blueprints, Animation Blueprints, Behavior Trees, Niagara, Maya, ZBrush, Blender, and Substance 3D Painter</dd></div>
+    </dl>
+    <section class="section" aria-labelledby="details-title">
+      <div class="section-heading">
+        <h2 id="details-title">Development highlights</h2>
+      </div>
+      <div class="detail-grid">
+        <div>
+          <h3>Four-form transformation</h3>
+          <p>I mapped each unlockable form to its equipment data and character model. A Blueprint Timeline drives the dissolve material as the player switches between two equipped forms.</p>
+        </div>
+        <div>
+          <h3>Curve-driven aerial movement</h3>
+          <p>I sampled the animation’s Distance Curve each frame and converted the change in distance into velocity. I combined it with the player’s input direction and used line traces to correct movement near the ground.</p>
+        </div>
+        <div>
+          <h3>Combat timing and boss phases</h3>
+          <p>I used Anim Notifies and Animation Blueprints to implement a 12-frame parry window and perfect-dodge invincibility. The final boss’s second phase also triggers the arena’s transition from a full moon to a blood moon.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <h2 id="gallery-title">Project gallery</h2>
+      </div>
+      <div class="gallery case-gallery">
+        <figure>
+          <a class="gallery-image" href="assets/samsara-gameplay.jpg" data-gallery aria-label="Enlarge image: Final boss · phase two gameplay">
+            <img src="assets/samsara-gameplay.jpg" width="1600" height="505" loading="lazy" alt="Final boss · phase two gameplay">
+          </a>
+          <figcaption>Final boss · phase two gameplay</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/samsara-forms.jpg" data-gallery aria-label="Enlarge image: Four playable combat forms">
+            <img src="assets/samsara-forms.jpg" width="1600" height="710" loading="lazy" alt="Four playable combat forms">
+          </a>
+          <figcaption>Four playable combat forms</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/samsara-movement.jpg" data-gallery aria-label="Enlarge the aerial movement implementation">
+            <img src="assets/samsara-movement.jpg" width="1600" height="930" loading="lazy" alt="Aerial attack gameplay with the animation Distance Curve and its Blueprint logic">
+          </a>
+          <figcaption>Distance Curve · aerial movement implementation</figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/samsara-vfx.jpg" data-gallery aria-label="Enlarge image: Niagara weapon-trail VFX">
+            <img src="assets/samsara-vfx.jpg" width="1600" height="865" loading="lazy" alt="Niagara weapon-trail VFX">
+          </a>
+          <figcaption>Niagara weapon-trail VFX</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <a href="index.html#work">← All projects</a>
+    <a href="stellva.html">Next project · <span lang="en">STELLVA</span> <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
