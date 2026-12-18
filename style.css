@@ -115,6 +115,8 @@ nav a:hover, .footer a:hover { color: var(--accent); }
 .text-link { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; color: var(--accent); font-size: .88rem; font-weight: 750; }
 .text-link:hover { color: var(--ink); }
 .project-copy .text-link { margin-top: .85rem; }
+.project-links { display: flex; flex-wrap: wrap; gap: 0 1.15rem; margin-top: .85rem; }
+.project-links .text-link { margin-top: 0; }
 
 .sculpture-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .gallery figure { min-width: 0; border: 1px solid var(--line); background: var(--panel); }
